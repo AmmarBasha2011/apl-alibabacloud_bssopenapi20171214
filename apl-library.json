@@ -1,0 +1,20 @@
+{
+  "name": "alibabacloud_bssopenapi20171214",
+  "package": "alibabacloud-bssopenapi20171214",
+  "version": "1.0.0",
+  "title": "مكتبة alibabacloud_bssopenapi20171214 للغة APL",
+  "description": "مكتبة alibabacloud_bssopenapi20171214 للغة APL. كلمات عربية للغة APL تلف حزمة alibabacloud_bssopenapi20171214.",
+  "entry": "alibabacloud_bssopenapi20171214_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "alibabacloud-bssopenapi20171214"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "alibabacloud_bssopenapi20171214"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-alibabacloud_bssopenapi20171214"
+}
