@@ -1,3 +1,5 @@
+Last updated: 2026-12-18
+
 # مكتبة alibabacloud_bssopenapi20171214 للغة APL
 
 مكتبة alibabacloud_bssopenapi20171214 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `alibabacloud_bssopenapi20171214`.
